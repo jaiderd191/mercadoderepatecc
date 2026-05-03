@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>al mayor</title>
+  <link rel="stylesheet" href="../asset/css/main.css">
+  <link rel="stylesheet" href="../asset/css/al mayor.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body class="bg-light">
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="#">🛍️ mercado de las pulgas cc</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="../../inicio.html">inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="./perfil.html">Mi perfil</a>
+          </li>
+          <li class="nav-item">
+            <a class=" nav-link active nav-link fw-semibold" href="./paginas/pages/almayor.html">Al mayor</a>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="container my-5">
+
+
+    <div class="card shadow-sm mb-5">
+      <div class="card-body">
+        <h3 class="card-title">Lista de productos al por mayor</h3>
+        <p id="almayor" class="text-muted">
+          Si quieres realizar compras con buen descuento, podemos ofrecerte precios especiales.
+        </p>
+
+        <div class="table-responsive">
+          <table class="table table-striped table-hover align-middle">
+            <thead class="table-dark">
+              <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Valor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="producto">
+                <td class="producto">Camisas Adidas</td>
+                <td class="producto">28</td>
+                <td class="producto">$420.000</td>
+              </tr>
+              <tr class="producto">
+                <td class="producto">Zapatos Amateur</td>
+                <td class="producto">4</td>
+                <td class="producto">$400.000</td>
+              </tr>
+              <tr class="producto">
+                <td class="producto">Sudaderas</td>
+                <td class="producto">10</td>
+                <td class="producto">$70.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h3 class="card-title mb-3">Crea tu perfil</h3>
+        <p class="text-muted">Inicia sesión y obtén múltiples beneficios</p>
+
+        <form id="formulario">
+          <div class="mb-3">
+            <label class="form-label" id="nombre">Nombre</label>
+            <input type="text" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Correo</label>
+            <input type="email" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Contraseña</label>
+            <input type="password" class="form-control" required>
+          </div>
+          <div class="container mt-5">
+            <button id="toggleProductos" class="btn btn-dark mt-3">Mostrar/Ocultar productos</button>
+          </div>
+
+          <button class="btn btn-primary w-100" type="submit">
+            Enviar
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+
+  <footer class="bg-dark text-white mt-5 pt-4 pb-3">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-4">
+          <h5>Mi Sitio</h5>
+          <p>Sitio web de ejemplo. Espero te haya gustado.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h5>Enlaces</h5>
+          <ul class="list-unstyled">
+            <li><a class="text-white" href="../../inicio.html">Inicio</a></li>
+            <li><a class="text-white" href="./perfil.html">Perfil</a></li>
+            <li><a class="text-white" href="./almayor.html">Al mayor</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <h5>Síguenos</h5>
+          <a class="text-white d-block" href="#">Facebook</a>
+          <a class="text-white d-block" href="#">Instagram</a>
+          <a class="text-white d-block" href="#">Twitter</a>
+        </div>
+
+      </div>
+
+      <hr class="bg-secondary">
+
+      <div class="text-center">
+        <small>&copy; 2026 Mi Sitio - Todos los derechos reservados</small>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="../asset/js/scrib2.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+
+</html>
